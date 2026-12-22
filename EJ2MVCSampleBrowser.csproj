@@ -13,7 +13,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>EJ2MVCSampleBrowser</RootNamespace>
     <AssemblyName>EJ2MVCSampleBrowser</AssemblyName>
-    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.7</TargetFrameworkVersion>
     <MvcBuildViews>false</MvcBuildViews>
     <UseIISExpress>true</UseIISExpress>
     <IISExpressSSLPort />
@@ -26,7 +26,7 @@
     <TargetFrameworkProfile />
     <Company>Syncfusion Inc</Company>
     <Copyright>Copyright (c) 2001 - 2026 Syncfusion® Inc.</Copyright>
-    <Version>35.2.12</Version>
+    <Version>36.1.28</Version>
     <AssemblyTitle>EJ2MVCSampleBrowser</AssemblyTitle>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
   </PropertyGroup>
@@ -85,40 +85,40 @@
     </Reference>
     <Reference Include="Syncfusion.Licensing">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>packages\Syncfusion.Licensing.35.2.12\lib\net462\Syncfusion.Licensing.dll</HintPath>
+      <HintPath>packages\Syncfusion.Licensing.36.1.28\lib\net47\Syncfusion.Licensing.dll</HintPath>
     </Reference>
     <Reference Include="Syncfusion.AspNetMvc.Base">
-      <HintPath>packages\Syncfusion.AspNetMvc.Base.35.2.12\lib\net462\Syncfusion.AspNetMvc.Base.dll</HintPath>
+      <HintPath>packages\Syncfusion.AspNetMvc.Base.36.1.28\lib\net47\Syncfusion.AspNetMvc.Base.dll</HintPath>
     </Reference>
     <Reference Include="Syncfusion.AspNetMvc.Buttons">
-      <HintPath>packages\Syncfusion.AspNetMvc.Buttons.35.2.12\lib\net462\Syncfusion.AspNetMvc.Buttons.dll</HintPath>
+      <HintPath>packages\Syncfusion.AspNetMvc.Buttons.36.1.28\lib\net47\Syncfusion.AspNetMvc.Buttons.dll</HintPath>
     </Reference>
     <Reference Include="Syncfusion.AspNetMvc.Popups">
-      <HintPath>packages\Syncfusion.AspNetMvc.Popups.35.2.12\lib\net462\Syncfusion.AspNetMvc.Popups.dll</HintPath>
+      <HintPath>packages\Syncfusion.AspNetMvc.Popups.36.1.28\lib\net47\Syncfusion.AspNetMvc.Popups.dll</HintPath>
     </Reference>
     <Reference Include="Syncfusion.AspNetMvc.DropDowns">
-      <HintPath>packages\Syncfusion.AspNetMvc.DropDowns.35.2.12\lib\net462\Syncfusion.AspNetMvc.DropDowns.dll</HintPath>
+      <HintPath>packages\Syncfusion.AspNetMvc.DropDowns.36.1.28\lib\net47\Syncfusion.AspNetMvc.DropDowns.dll</HintPath>
     </Reference>
     <Reference Include="Syncfusion.AspNetMvc.SplitButtons">
-      <HintPath>packages\Syncfusion.AspNetMvc.SplitButtons.35.2.12\lib\net462\Syncfusion.AspNetMvc.SplitButtons.dll</HintPath>
+      <HintPath>packages\Syncfusion.AspNetMvc.SplitButtons.36.1.28\lib\net47\Syncfusion.AspNetMvc.SplitButtons.dll</HintPath>
     </Reference>
     <Reference Include="Syncfusion.AspNetMvc.Notifications">
-      <HintPath>packages\Syncfusion.AspNetMvc.Notifications.35.2.12\lib\net462\Syncfusion.AspNetMvc.Notifications.dll</HintPath>
+      <HintPath>packages\Syncfusion.AspNetMvc.Notifications.36.1.28\lib\net47\Syncfusion.AspNetMvc.Notifications.dll</HintPath>
     </Reference>
     <Reference Include="Syncfusion.AspNetMvc.Lists">
-      <HintPath>packages\Syncfusion.AspNetMvc.Lists.35.2.12\lib\net462\Syncfusion.AspNetMvc.Lists.dll</HintPath>
+      <HintPath>packages\Syncfusion.AspNetMvc.Lists.36.1.28\lib\net47\Syncfusion.AspNetMvc.Lists.dll</HintPath>
     </Reference>
     <Reference Include="Syncfusion.AspNetMvc.Navigations">
-      <HintPath>packages\Syncfusion.AspNetMvc.Navigations.35.2.12\lib\net462\Syncfusion.AspNetMvc.Navigations.dll</HintPath>
+      <HintPath>packages\Syncfusion.AspNetMvc.Navigations.36.1.28\lib\net47\Syncfusion.AspNetMvc.Navigations.dll</HintPath>
     </Reference>
     <Reference Include="Syncfusion.AspNetMvc.Ribbon">
-      <HintPath>packages\Syncfusion.AspNetMvc.Ribbon.35.2.12\lib\net462\Syncfusion.AspNetMvc.Ribbon.dll</HintPath>
+      <HintPath>packages\Syncfusion.AspNetMvc.Ribbon.36.1.28\lib\net47\Syncfusion.AspNetMvc.Ribbon.dll</HintPath>
     </Reference>
     <Reference Include="Syncfusion.AspNetMvc.Inputs">
-      <HintPath>packages\Syncfusion.AspNetMvc.Inputs.35.2.12\lib\net462\Syncfusion.AspNetMvc.Inputs.dll</HintPath>
+      <HintPath>packages\Syncfusion.AspNetMvc.Inputs.36.1.28\lib\net47\Syncfusion.AspNetMvc.Inputs.dll</HintPath>
     </Reference>
     <Reference Include="Syncfusion.AspNetMvc.PptxEditor">
-      <HintPath>packages\Syncfusion.AspNetMvc.PptxEditor.35.2.12\lib\net462\Syncfusion.AspNetMvc.PptxEditor.dll</HintPath>
+      <HintPath>packages\Syncfusion.AspNetMvc.PptxEditor.36.1.28\lib\net47\Syncfusion.AspNetMvc.PptxEditor.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Data" />
@@ -197,6 +197,16 @@
     <Compile Include="Controllers\HomeController.cs" />
     <Compile Include="Controllers\ScheduleHub.cs" />
     <Compile Include="Controllers\PPTXEditor\DefaultController.cs" />
+    <Compile Include="Controllers\PPTXEditor\RibbonCustomizationController.cs" />
+    <Compile Include="Controllers\PPTXEditor\SlideNavigationController.cs" />
+    <Compile Include="Controllers\PPTXEditor\SlideShowViewController.cs" />
+    <Compile Include="Controllers\PPTXEditor\SlidePresenterViewController.cs" />
+    <Compile Include="Controllers\PPTXEditor\NotesEditingController.cs" />
+    <Compile Include="Controllers\PPTXEditor\SlideDragAndDropController.cs" />
+    <Compile Include="Controllers\PPTXEditor\ViewOnlyController.cs" />
+    <Compile Include="Controllers\PPTXEditor\DocumentListController.cs" />
+    <Compile Include="Controllers\PPTXEditor\ShapesController.cs" />
+    <Compile Include="Controllers\PPTXEditor\ParagraphFormattingController.cs" />
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
@@ -336,6 +346,17 @@
     <Content Include="Scripts\samplelist.js" />
     <Content Include="Scripts\PPTXEditor\sample.pptx" />
     <Content Include="Views\PPTXEditor\Default.cshtml" />
+    <Content Include="Views\PPTXEditor\RibbonCustomization.cshtml" />
+    <Content Include="Views\PPTXEditor\SlideNavigation.cshtml" />
+    <Content Include="Views\PPTXEditor\SlideShowView.cshtml" />
+    <Content Include="Views\PPTXEditor\SlidePresenterView.cshtml" />
+    <Content Include="Views\PPTXEditor\NotesEditing.cshtml" />
+    <Content Include="Views\PPTXEditor\SlideDragAndDrop.cshtml" />
+    <Content Include="Views\PPTXEditor\ViewOnly.cshtml" />
+    <Content Include="Views\PPTXEditor\DocumentList.cshtml" />
+    <Content Include="Views\PPTXEditor\Shapes.cshtml" />
+    <Content Include="Views\PPTXEditor\ParagraphFormatting.cshtml" />
+    <Content Include="Views\PPTXEditor\_PptxFileIcon.cshtml" />
     <Content Include="Scripts\sampleOrder.json" />
     <Content Include="Scripts\search-index.js" />
     <Content Include="Scripts\SpreadsheetImage.txt" />
